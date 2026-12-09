@@ -1,16 +1,18 @@
 # installing arch linux
 
-a simple guide to installing arch linux using the built in archinstall installer
+a guide to installing arch linux using archinstall
 
-arch linux is a rolling release distribution that gives you more control over your system
+unlike ubuntu and linux mint arch linux uses a terminal based installer instead of a traditional graphical installer
 
 ## requirements
 
-- a 64 bit processor
+- 64 bit processor
 - 4gb of ram recommended
 - 20gb of storage or more
-- an 8gb usb drive
-- a working internet connection
+- 8gb usb drive
+- internet connection
+
+make sure to back up your important files before installing
 
 ## 1 - download arch linux
 
@@ -22,19 +24,23 @@ download the latest iso from the official arch linux website
 
 use rufus on windows or balena etcher on linux
 
-select the downloaded iso and your usb drive
+select the arch linux iso and your usb drive then start writing the image
 
-start writing the image and wait until it finishes
+if rufus asks which image mode to use select the recommended option
 
 **everything on the selected usb drive will be erased**
+
+![usb creation](https://d3t0tbmlie281e.cloudfront.net/igi/framework/hN2YQiRMnaCMbEnj.medium)
 
 ## 3 - boot from the usb
 
 restart your computer and open the boot menu
 
-select your usb drive and choose the arch linux install medium
+select your usb drive and choose arch linux install medium
 
-the system will boot into a terminal instead of a graphical desktop
+if the usb fails to boot check the secure boot requirements in the official arch wiki
+
+![arch linux boot menu](https://d3t0tbmlie281e.cloudfront.net/igi/framework/3pR3vTRN4OoQoOcw.medium)
 
 ## 4 - connect to the internet
 
@@ -65,7 +71,7 @@ connect to your network
 station wlan0 connect "network name"
 ```
 
-replace wlan0 with your actual wireless device name if needed
+replace wlan0 with your actual wireless device name
 
 type exit when connected
 
@@ -75,9 +81,11 @@ test your connection
 ping -c 4 archlinux.org
 ```
 
+![arch linux terminal](https://d3t0tbmlie281e.cloudfront.net/igi/framework/ENuUvTRNwCoQoOcw.medium)
+
 ## 5 - start archinstall
 
-run the following command
+run
 
 ```bash
 archinstall
@@ -85,33 +93,43 @@ archinstall
 
 use the arrow keys and enter to navigate through the installer
 
+use space to select options where required
+
+![archinstall main menu](https://d3t0tbmlie281e.cloudfront.net/igi/framework/GbfmvTRNyJoQoOcw.medium)
+
 ## 6 - language and region
 
 select your preferred language and keyboard layout
 
-choose a nearby mirror region for downloading packages
+open mirrors and repositories and choose a nearby region
+
+![locale configuration](https://d3t0tbmlie281e.cloudfront.net/igi/framework/VOhBvTRNIWoQoOcw.medium)
 
 ## 7 - disk configuration
 
 open disk configuration and select partitioning
 
-for a fresh installation choose the automatic partitioning option
+for a fresh installation select the automatic partitioning option
 
-select the correct drive and choose ext4 as the filesystem
+select the correct drive and choose ext4 as your filesystem
 
-**automatic partitioning can erase everything on the selected drive**
+**this can erase your entire drive including your existing operating system and personal files**
 
-if you want to keep another operating system use the official dual boot documentation instead
+if you want to keep another operating system check the official dual boot documentation instead
+
+![disk configuration](https://d3t0tbmlie281e.cloudfront.net/igi/framework/APEPvTRN4kK2W6xu.medium)
 
 ## 8 - bootloader and kernel
 
-select grub as your bootloader
+open the bootloader settings and select grub
 
 select the standard linux kernel
 
-you can also choose linux-lts if you prefer a long term support kernel
+you can also select linux-lts if you prefer a long term support kernel
 
-## 9 - hostname
+![bootloader configuration](https://d3t0tbmlie281e.cloudfront.net/igi/framework/OOn1vTRNB3oQoOcw.medium)
+
+## 9 - hostname and user account
 
 choose a name for your computer
 
@@ -121,56 +139,66 @@ for example
 archlinux
 ```
 
-## 10 - user account
+open authentication and create your user account
 
-open the authentication settings
-
-create a username and password
+choose a username and a strong password
 
 give your user sudo permissions so you can manage the system
 
-## 11 - desktop environment
+![user account configuration](https://d3t0tbmlie281e.cloudfront.net/igi/framework/PPM1vTRNiiCJvXnB.medium)
+
+## 10 - desktop environment
 
 open profile and select desktop
 
-choose the desktop environment you want to install
+choose your preferred desktop environment
 
-- gnome
-- kde plasma
-- xfce
-- cinnamon
-- mate
-- lxqt
-
-gnome and kde plasma are good options for beginners
+| desktop environment | description |
+| --- | --- |
+| gnome | modern and simple |
+| kde plasma | highly customizable |
+| xfce | lightweight and fast |
+| cinnamon | traditional desktop |
+| mate | simple and lightweight |
+| lxqt | minimal resource usage |
 
 select the appropriate graphics driver for your hardware
 
-## 12 - audio
+![desktop profile configuration](https://d3t0tbmlie281e.cloudfront.net/igi/framework/qbb5vTRNt4K2W6xu.medium)
 
-select pipewire for audio support
+## 11 - audio and network
 
-## 13 - network configuration
+open applications and select pipewire for audio support
 
-select networkmanager so you can manage internet connections from your desktop
+enable bluetooth if you need it
 
-## 14 - timezone
+open network configuration and select networkmanager
 
-select your timezone and leave automatic time synchronization enabled
+this allows you to manage internet connections from your desktop
 
-## 15 - install arch linux
+## 12 - timezone
 
-review all your settings before selecting install
+select your timezone and keep automatic time synchronization enabled
 
-make sure the correct storage drive is selected
+you can also add extra packages if you need them
 
-confirm the installation and wait for the packages to finish downloading
+## 13 - install arch linux
 
-## 16 - restart
+review all your settings before continuing
 
-once the installation is complete select reboot
+double check the selected storage drive
+
+select install and confirm
+
+wait until the installation is complete
+
+## 14 - restart
+
+select reboot system once the installation is complete
 
 remove the usb drive and boot into your new arch linux system
+
+![installation completed](https://d3t0tbmlie281e.cloudfront.net/igi/framework/YIRXvURNYKoQoOcw.medium)
 
 ## after installation
 
@@ -180,23 +208,37 @@ update your system
 sudo pacman -Syu
 ```
 
-install applications using pacman
+install a package
 
 ```bash
 sudo pacman -S package-name
 ```
 
-search for available packages
+remove a package
+
+```bash
+sudo pacman -R package-name
+```
+
+search for a package
 
 ```bash
 pacman -Ss package-name
 ```
 
-arch linux is a rolling release so remember to keep your system updated
+list installed packages
+
+```bash
+pacman -Q
+```
+
+arch linux is a rolling release distribution so make sure to update your system regularly
+
+avoid partial system upgrades
 
 ## manual installation
 
-if you prefer installing arch linux manually without archinstall follow the official installation guide
+if you want to install arch linux without archinstall follow the official installation guide
 
 [manual installation guide](https://wiki.archlinux.org/title/Installation_guide)
 
@@ -209,14 +251,16 @@ if you prefer installing arch linux manually without archinstall follow the offi
 - [arch package database](https://archlinux.org/packages/)
 - [arch user repository](https://aur.archlinux.org/)
 
-## illustrated installation guide
-
-[installation guide with screenshots](https://guides.frame.work/Guide/Arch%2BLinux%2Bon%2Bthe%2BFramework%2BDesktop/416)
-
 ## credits
 
-illustrated installation reference by matt hartley and contributors from framework
+screenshots by matt hartley and framework contributors
 
-technical references from the arch wiki and archinstall documentation
+[original screenshot source](https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Desktop/416)
+
+technical references from the arch wiki
+
+screenshots may differ depending on your archinstall version and hardware
+
+---
 
 [back to installation guides](../installation.md)
