@@ -1,0 +1,104 @@
+{% extends "main.html" %}
+
+{% block tabs %}{% endblock %}
+
+{% block content %}
+<section class="winbook-hero" id="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-brand" aria-hidden="true">
+        <img
+            src="{{ 'assets/brand/eyes.png' | url }}"
+            class="hero-eyes"
+            alt=""
+        >
+    </div>
+
+    <div class="hero-content">
+        <span class="hero-label">
+            Open-source Linux documentation
+        </span>
+
+        <h1>Your journey into<br>Linux starts here.</h1>
+
+        <p>
+            Installation guides, essential commands and practical
+            solutions for navigating the Linux ecosystem.
+        </p>
+
+        <div class="hero-actions">
+            <a class="button-primary"
+               href="{{ 'installation/' | url }}">
+                Get started →
+            </a>
+
+            <a class="button-secondary"
+               href="{{ config.repo_url }}">
+                View on GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="winbook-section">
+    <div class="section-heading">
+        <span class="section-label">01 / Distributions</span>
+        <h2>Find your distribution.</h2>
+        <p>Choose a Linux distribution to get started.</p>
+    </div>
+
+    <div class="distro-grid">
+        {% set distributions = [
+            ('Ubuntu', 'ubuntu', 'A great place to start.'),
+            ('Linux Mint', 'linux-mint', 'Familiar, simple and reliable.'),
+            ('Fedora', 'fedora', 'Modern Linux technologies.'),
+            ('Debian', 'debian', 'Built around stability.'),
+            ('Arch Linux', 'arch-linux', 'Build your own experience.')
+        ] %}
+
+        {% for name, slug, description in distributions %}
+        <a class="distro-card spotlight"
+           href="{{ ('installation/' ~ slug ~ '/') | url }}">
+            <img
+                src="{{ ('assets/distros/' ~ slug ~ '.svg') | url }}"
+                alt=""
+                class="distro-logo"
+            >
+            <h3>{{ name }}</h3>
+            <p>{{ description }}</p>
+            <span class="card-arrow">↗</span>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="winbook-section">
+    <div class="section-heading">
+        <span class="section-label">02 / Documentation</span>
+        <h2>Everything you need.</h2>
+    </div>
+
+    <div class="resource-grid">
+        <a class="resource-card spotlight"
+           href="{{ 'commands/' | url }}">
+            <span class="resource-icon">&gt;_</span>
+            <h3>Linux commands</h3>
+            <p>Essential commands for everyday use.</p>
+        </a>
+
+        <a class="resource-card spotlight"
+           href="{{ 'troubleshooting/' | url }}">
+            <span class="resource-icon">+</span>
+            <h3>Troubleshooting</h3>
+            <p>Find solutions to common Linux problems.</p>
+        </a>
+
+        <a class="resource-card spotlight"
+           href="{{ 'installation/' | url }}">
+            <span class="resource-icon">↓</span>
+            <h3>Installation</h3>
+            <p>Get Linux running on your computer.</p>
+        </a>
+    </div>
+</section>
+{% endblock %}
