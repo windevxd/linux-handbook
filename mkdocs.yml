@@ -9,10 +9,8 @@ repo_name: windevxd/linux-handbook
 theme:
   name: material
   custom_dir: overrides
-
-   logo: eyes-transparent.png
+  logo: eyes-transparent.png
   favicon: eyes-transparent.png
-
   language: en
 
   icon:
