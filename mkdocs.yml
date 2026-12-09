@@ -1,21 +1,48 @@
 site_name: Linux Handbook
 site_author: windev
 site_description: Practical Linux guides and troubleshooting
+site_url: https://windevx.pages.dev/
 
 repo_url: https://github.com/windevxd/linux-handbook
 repo_name: windevxd/linux-handbook
 
 theme:
   name: material
+  icon:
+    logo: fontawesome/brands/linux
+    repo: fontawesome/brands/github
+
+  font:
+    text: Inter
+    code: JetBrains Mono
+
   palette:
-    scheme: slate
-    primary: black
-    accent: blue
+    - scheme: slate
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+    - scheme: default
+      primary: white
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.top
     - navigation.sections
+    - navigation.instant
+    - navigation.tracking
+    - navigation.footer
+    - navigation.indexes
     - content.code.copy
+    - content.code.annotate
+    - search.suggest
     - search.highlight
 
 nav:
@@ -33,8 +60,22 @@ nav:
 markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.details
   - tables
   - admonition
+  - attr_list
+  - md_in_html
 
 plugins:
   - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/windevxd
+
+copyright: Copyright &copy; 2026 windev
+
+extra_css:
+  - stylesheets/extra.css
