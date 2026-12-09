@@ -1,0 +1,40 @@
+site_name: Linux Handbook
+site_author: windev
+site_description: Practical Linux guides and troubleshooting
+
+repo_url: https://github.com/windevxd/linux-handbook
+repo_name: windevxd/linux-handbook
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: black
+    accent: blue
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.sections
+    - content.code.copy
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Commands: commands.md
+  - Troubleshooting: troubleshooting.md
+  - Installation:
+      - Overview: installation.md
+      - Ubuntu: installation/ubuntu.md
+      - Linux Mint: installation/linux-mint.md
+      - Fedora: installation/fedora.md
+      - Debian: installation/debian.md
+      - Arch Linux: installation/arch-linux.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - tables
+  - admonition
+
+plugins:
+  - search
