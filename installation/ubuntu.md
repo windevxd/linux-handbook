@@ -1,133 +1,121 @@
 # installing ubuntu
 
-this guide covers the installation of ubuntu 24.04 lts
+a simple installation guide for ubuntu 24.04 lts
 
 ## requirements
 
-- 4gb of ram or more recommended
+- 4gb of ram
 - at least 25gb of storage
-- a usb drive with at least 8gb of storage
-- an internet connection is recommended
+- an 8gb usb drive
+- internet connection recommended
 
 ## 1 - download ubuntu
 
-download the ubuntu desktop iso from the official website
+download the ubuntu desktop iso
 
 [download ubuntu](https://ubuntu.com/download/desktop)
 
 ## 2 - create a bootable usb
 
-use rufus on windows or balenaetcher on linux and macos
+use rufus on windows or disks on ubuntu to write the iso to your usb
 
-select the downloaded iso and your usb drive then start writing the image
+**make sure to back up your usb because everything on it will be erased**
 
-**warning: this will erase everything on the usb drive**
-
-![bootable usb](../images/ubuntu/usb.png)
+![rufus](https://ubuntu.com/desktop/docs/en/24.04/_images/rufus-iso-selected.png)
 
 ## 3 - boot from the usb
 
-restart your computer and open the boot menu
+restart your computer and open the boot menu using the key for your device
 
-the boot menu key depends on your computer manufacturer
+select your usb drive and wait for ubuntu to load
 
-select your usb drive
+## 4 - language
 
-![boot menu](../images/ubuntu/boot.png)
+select your preferred language
 
-## 4 - select your language
+![language](https://ubuntu.com/desktop/docs/en/24.04/_images/choose-your-language.jpeg)
 
-choose your preferred language and continue
+## 5 - accessibility
 
-![language selection](../images/ubuntu/language.png)
+change these settings if needed or continue
 
-## 5 - accessibility settings
-
-change any accessibility settings you need or continue
-
-![accessibility](../images/ubuntu/accessibility.png)
+![accessibility](https://ubuntu.com/desktop/docs/en/24.04/_images/accessibility.jpeg)
 
 ## 6 - keyboard layout
 
-select the keyboard layout that matches your keyboard
+select the layout that matches your keyboard
 
-![keyboard layout](../images/ubuntu/keyboard.png)
+![keyboard](https://ubuntu.com/desktop/docs/en/24.04/_images/keyboard-layout.jpeg)
 
 ## 7 - internet connection
 
-connect to your network or continue without internet
+connect to your network or continue offline
 
-![internet connection](../images/ubuntu/network.png)
+![internet](https://ubuntu.com/desktop/docs/en/24.04/_images/internet-connection.jpeg)
 
 ## 8 - try or install ubuntu
 
-select install ubuntu to continue
+select install ubuntu or try it first without changing your system
 
-you can also try ubuntu without installing it
-
-![installation](../images/ubuntu/install.png)
+![install ubuntu](https://ubuntu.com/desktop/docs/en/24.04/_images/try-or-install-ubuntu.jpeg)
 
 ## 9 - installation type
 
 select interactive installation
 
-![installation type](../images/ubuntu/type.png)
+![installation type](https://ubuntu.com/desktop/docs/en/24.04/_images/type-of-installation.jpeg)
 
 ## 10 - applications
 
-choose default selection for a basic installation or extended selection for additional applications
+choose default for a basic setup or extended for more applications
 
-![applications](../images/ubuntu/apps.png)
+![applications](https://ubuntu.com/desktop/docs/en/24.04/_images/applications.jpeg)
 
-## 11 - third party software
+## 11 - drivers and media support
 
-enable additional drivers and media support if needed
+enable additional drivers and media formats if needed
 
-![third party software](../images/ubuntu/drivers.png)
+![drivers](https://ubuntu.com/desktop/docs/en/24.04/_images/optimise-your-computer.jpeg)
 
 ## 12 - disk setup
 
-choose how you want ubuntu to be installed
+- erase disk removes all data from the selected drive
+- install alongside keeps your existing os when available
+- manual installation is for custom partitioning
 
-- erase disk replaces everything on the selected drive
-- install alongside keeps your existing operating system when available
-- manual installation lets you manage partitions yourself
+**back up your important files and double check the selected drive before continuing**
 
-**back up your files before continuing and make sure you select the correct drive**
-
-![disk setup](../images/ubuntu/disk.png)
+![disk setup](https://ubuntu.com/desktop/docs/en/24.04/_images/disk-setup.jpeg)
 
 ## 13 - create your account
 
-enter your name username computer name and password
+choose your username computer name and password
 
-![account setup](../images/ubuntu/account.png)
+![account](https://ubuntu.com/desktop/docs/en/24.04/_images/create-your-account.jpeg)
 
 ## 14 - timezone
 
 select your timezone
 
-![timezone](../images/ubuntu/timezone.png)
+![timezone](https://ubuntu.com/desktop/docs/en/24.04/_images/select-your-timezone.jpeg)
 
-## 15 - start the installation
+## 15 - start installing
 
-review your settings before clicking install
+review your settings and click install when ready
 
-![installation summary](../images/ubuntu/summary.png)
+![summary](https://ubuntu.com/desktop/docs/en/24.04/_images/ready-to-install.jpeg)
 
 ## 16 - restart
 
-wait until the installation finishes
+restart your computer once the installation is finished and remove the usb when asked
 
-restart your computer and remove the usb drive when prompted
+![complete](https://ubuntu.com/desktop/docs/en/24.04/_images/installation-complete.jpeg)
 
-![installation complete](../images/ubuntu/complete.png)
+## 17 - ubuntu desktop
 
-## 17 - welcome to ubuntu
+log in to your new system
 
-log in using the account you created
-
-![ubuntu desktop](../images/ubuntu/desktop.png)
+![desktop](https://ubuntu.com/desktop/docs/en/24.04/_images/ubuntu-24-04-desktop.jpeg)
 
 ## 18 - update your system
 
@@ -138,6 +126,8 @@ sudo apt update
 sudo apt upgrade
 ```
 
-## references
+## credits
 
-- [official ubuntu installation documentation](https://ubuntu.com/desktop/docs/en/24.04/tutorial/install-ubuntu-desktop/)
+screenshots from the [official ubuntu documentation](https://ubuntu.com/desktop/docs/en/24.04/tutorial/install-ubuntu-desktop/)
+
+[back to installation guides](../installation.md)
