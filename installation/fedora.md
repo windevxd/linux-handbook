@@ -1,123 +1,136 @@
 # installing fedora
 
-a simple guide to installing fedora workstation
+a simple guide to installing fedora 44 workstation
 
 ## requirements
 
+- a compatible 64 bit processor
 - 4gb of ram recommended
 - 40gb of available storage recommended
 - an 8gb usb drive
-- a compatible 64 bit processor
+- internet connection recommended
 
 ## 1 - download fedora
 
-download fedora workstation from the official website
+download fedora workstation or let fedora media writer download it for you
 
 [download fedora](https://fedoraproject.org/workstation/download/)
 
-fedora workstation comes with the gnome desktop by default
+![downloading fedora](https://cdn.fedoramagazine.org/wp-content/uploads/2016/10/media-writer-4-1024x831.jpg)
 
 ## 2 - create a bootable usb
 
-download fedora media writer from the official website
+open fedora media writer and select your usb drive
 
-open it and select fedora workstation then select your usb drive and start writing
+make sure you select the correct device before writing the image
 
 **everything on the selected usb drive will be erased**
+
+![fedora media writer](https://cdn.fedoramagazine.org/wp-content/uploads/2016/10/media-writer-5-1024x804.jpg)
 
 ## 3 - boot from the usb
 
 restart your computer and open the boot menu
 
-select your usb drive and start fedora
+select your usb drive then choose the option to test the media and start fedora
+
+![boot menu](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-grub-boot-menu.png)
 
 ## 4 - live desktop
 
 you can try fedora without installing it
 
-open the installer when you are ready
+click install fedora linux when you are ready
 
-## 5 - language
+![live desktop](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-live-welcome-dialog.png)
 
-select your preferred language and check your keyboard layout
+## 5 - language and keyboard
 
-## 6 - installation destination
+choose your preferred language and keyboard layout
 
-select the drive where you want to install fedora
+![language and keyboard](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-language-english.png)
 
-make sure you select the correct drive
+## 6 - installation method
 
-## 7 - installation method
+choose the drive and installation method you want to use
 
-choose how you want to install fedora
+only select use entire disk if you want to remove the existing operating system and all files on that drive
 
-- use entire disk for a fresh installation
-- share disk with another operating system for dual boot
-- assign mount points for custom partitioning
+**back up your important files before continuing**
 
-**using the entire disk will remove all existing data from it**
+![installation method](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-installation-method.png)
 
-## 8 - storage configuration
+## 7 - storage configuration
 
-configure your storage and enable disk encryption if needed
+enable encryption if you want to protect your stored data
 
-fedora workstation uses btrfs by default
+keep your encryption password somewhere safe if you enable it
 
-## 9 - review and install
+![storage configuration](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-storage-encryption.png)
 
-review your installation settings and make sure everything is correct before continuing
+## 8 - review and install
 
-![review installation](https://fedoracom.wpenginepowered.com/wp-content/uploads/2025/08/Screen-Shot-2025-08-01-at-11.23.10-1-1024x635.png)
+check the selected drive and partition layout before starting the installation
 
-## 10 - installation
+![review installation](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-review-install.png)
 
-wait for fedora to finish installing
+## 9 - installation
 
-![installation progress](https://fedoracom.wpenginepowered.com/wp-content/uploads/2025/08/Screen-Shot-2025-08-01-at-11.26.06-2-1024x635.png)
+wait for the installer to finish and keep your computer connected to power
 
-## 11 - restart
+![installation progress](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-install-progress.png)
 
-close the installer once the installation is finished
+## 10 - restart
 
-restart your computer and remove the usb drive
+exit to the live desktop and shut down your computer
 
-## 12 - initial setup
+remove the usb drive and turn your computer back on
 
-complete the gnome initial setup
+![installation complete](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-anaconda-install-complete.png)
 
-configure your privacy settings and create your user account when prompted
+## 11 - initial setup
 
-## 13 - update your system
+click start setup and configure your privacy preferences
 
-open the terminal and run
+create your user account and password to finish setting up fedora
+
+![initial setup](https://computingforgeeks.com/wp-content/uploads/2026/05/wm-fedora-44-gnome-initial-setup-welcome.png)
+
+## after installation
+
+open the terminal and update your system
 
 ```bash
 sudo dnf upgrade --refresh
 ```
 
-unlike ubuntu and linux mint fedora uses dnf instead of apt
-
-## 14 - installing software
-
-you can install applications using gnome software or the terminal
+you can install software using gnome software or the dnf package manager
 
 ```bash
 sudo dnf install package-name
 ```
 
-replace package-name with the application you want to install
+replace package-name with the name of the package you want to install
 
 ## useful resources
 
-- [official website](https://fedoraproject.org/)
+- [official fedora website](https://fedoraproject.org/)
 - [fedora documentation](https://docs.fedoraproject.org/)
 - [fedora community](https://discussion.fedoraproject.org/)
 - [fedora magazine](https://fedoramagazine.org/)
 
 ## credits
 
-screenshots from the [official fedora community blog](https://communityblog.fedoraproject.org/anaconda-webui-progress-update-and-roadmap/)
+installation screenshots by jos phat mutai from computingforgeeks
 
-the screenshots show the fedora 43 cinnamon prerelease installer which uses the same web based installation interface
+- [original fedora 44 installation guide](https://computingforgeeks.com/install-fedora-44-step-by-step-screenshots/)
+
+media writer screenshots from fedora magazine
+
+- [original media writer guide](https://fedoramagazine.org/make-fedora-usb-stick/)
+
+the media writer screenshots show an older version of the application so the interface may look different
+
+all screenshots belong to their respective owners
 
 [back to installation guides](../installation.md)
