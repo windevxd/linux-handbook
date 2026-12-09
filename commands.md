@@ -1,0 +1,22 @@
+# basic linux commands
+
+- `ls` lists files and directories
+- `cd` changes the current directory
+- `pwd` shows the current directory
+- `mkdir` creates a directory
+- `rmdir` removes an empty directory
+- `touch` creates an empty file if it does not exist
+- `rm` removes files
+- `cp` copies files
+- `mv` moves or renames files
+- `cat` displays file contents
+- `clear` clears the terminal
+- `whoami` shows the current username
+- `uname` shows system information
+- `sudo` runs a command with elevated privileges
+- `apt update` updates the package list
+- `apt upgrade` upgrades installed packages
+- `df -h` shows disk space usage
+- `free -h` shows memory usage
+- `top` displays running processes
+- `man` opens the manual for a command
