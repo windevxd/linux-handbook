@@ -8,7 +8,7 @@
 
     <div class="hero-brand" aria-hidden="true">
         <img
-            src="{{ 'assets/brand/eyes.png' | url }}"
+            src="{{ 'eyes.png' | url }}"
             class="hero-eyes"
             alt=""
         >
@@ -49,20 +49,23 @@
 
     <div class="distro-grid">
         {% set distributions = [
-            ('Ubuntu', 'ubuntu', 'A great place to start.'),
-            ('Linux Mint', 'linux-mint', 'Familiar, simple and reliable.'),
-            ('Fedora', 'fedora', 'Modern Linux technologies.'),
-            ('Debian', 'debian', 'Built around stability.'),
-            ('Arch Linux', 'arch-linux', 'Build your own experience.')
+            ('Ubuntu', 'ubuntu', 'ubuntu', 'E95420', 'A great place to start.'),
+            ('Linux Mint', 'linux-mint', 'linuxmint', '87CF3E', 'Familiar, simple and reliable.'),
+            ('Fedora', 'fedora', 'fedora', '51A2DA', 'Modern Linux technologies.'),
+            ('Debian', 'debian', 'debian', 'A81D33', 'Built around stability.'),
+            ('Arch Linux', 'arch-linux', 'archlinux', '1793D1', 'Build your own experience.')
         ] %}
 
-        {% for name, slug, description in distributions %}
+        {% for name, slug, icon, color, description in distributions %}
         <a class="distro-card spotlight"
            href="{{ ('installation/' ~ slug ~ '/') | url }}">
             <img
-                src="{{ ('assets/distros/' ~ slug ~ '.svg') | url }}"
+                src="https://cdn.simpleicons.org/{{ icon }}/{{ color }}"
                 alt=""
                 class="distro-logo"
+                loading="lazy"
+                width="42"
+                height="42"
             >
             <h3>{{ name }}</h3>
             <p>{{ description }}</p>
@@ -76,6 +79,7 @@
     <div class="section-heading">
         <span class="section-label">02 / Documentation</span>
         <h2>Everything you need.</h2>
+        <p>Practical resources for your Linux journey.</p>
     </div>
 
     <div class="resource-grid">
