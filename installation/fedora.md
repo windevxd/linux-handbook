@@ -121,7 +121,7 @@ replace package-name with the name of the package you want to install
 
 ## credits
 
-installation screenshots by jos phat mutai from computingforgeeks
+installation screenshots by josphat mutai from computingforgeeks
 
 - [original fedora 44 installation guide](https://computingforgeeks.com/install-fedora-44-step-by-step-screenshots/)
 
