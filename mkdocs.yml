@@ -1,6 +1,6 @@
-site_name: Linux Handbook
+site_name: Linux Winbook
 site_author: windev
-site_description: Practical Linux guides and troubleshooting
+site_description: Your journey into Linux starts here.
 site_url: https://windevx.pages.dev/
 
 repo_url: https://github.com/windevxd/linux-handbook
@@ -8,8 +8,14 @@ repo_name: windevxd/linux-handbook
 
 theme:
   name: material
+  custom_dir: overrides
+
+  logo: eyes.png
+  favicon: eyes.png
+
+  language: en
+
   icon:
-    logo: fontawesome/brands/linux
     repo: fontawesome/brands/github
 
   font:
@@ -17,33 +23,26 @@ theme:
     code: JetBrains Mono
 
   palette:
-    - scheme: slate
-      primary: black
-      accent: light blue
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
-
-    - scheme: default
-      primary: white
-      accent: blue
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
+    scheme: slate
+    primary: black
+    accent: white
 
   features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.path
     - navigation.tabs
     - navigation.tabs.sticky
-    - navigation.top
-    - navigation.sections
-    - navigation.instant
-    - navigation.tracking
-    - navigation.footer
-    - navigation.indexes
     - content.code.copy
     - content.code.annotate
     - search.suggest
     - search.highlight
+    - toc.follow
 
 nav:
   - Home: index.md
@@ -58,24 +57,32 @@ nav:
       - Arch Linux: installation/arch-linux.md
 
 markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.inlinehilite
   - pymdownx.details
-  - tables
-  - admonition
-  - attr_list
-  - md_in_html
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
 
 plugins:
   - search
 
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/winbook.js
+
 extra:
+  generator: false
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/windevxd
 
 copyright: Copyright &copy; 2026 windev
-
-extra_css:
-  - stylesheets/extra.css
